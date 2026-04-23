@@ -6,5 +6,9 @@ jobs:
   saludo:
    runs-on: ubuntu-latest
    steps:
-     - name: HelloMRM
+     - name: Primer escenario
        run: echo "Hola, mundo, desde MRM"
+     - name: Segundo escenario
+       run: |
+         echo "Step 2. Segundo saludo"
+         echo "Step 3. Tercer saludo"
