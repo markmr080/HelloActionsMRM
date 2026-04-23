@@ -1,0 +1,10 @@
+name: HelloMRM
+
+on: [push]
+
+jobs:
+  saludo:
+   runs-on: ubuntu-latest
+   steps:
+     - name: HelloMRM
+       run: echo "Hola, mundo, desde MRM"
